@@ -342,6 +342,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "f945242c891129df6205c781bc735c88321f100735a7a660a84c460a0bc0af40"
+    },
+    {
+      "recorded_at": "2026-11-28T22:00:11+00:00",
+      "slot": "evening",
+      "title": "A placebo can help even when you know it's a placebo",
+      "topic": "open-label-placebo",
+      "source": "Kaptchuk TJ, et al. Placebos without deception: a randomized controlled trial in irritable bowel syndrome. PLoS ONE, 2010.",
+      "video_id": "n7dajdzC72A",
+      "publish_at": null,
+      "manual_schedule": false,
+      "visibility": "public",
+      "script_sha256": "2f0e05f7c33f9cc35a3395822179e63a84037570c9b67a040d10cf8ce7f6887e"
     }
   ]
 }
