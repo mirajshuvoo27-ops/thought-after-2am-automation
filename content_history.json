@@ -354,6 +354,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "2f0e05f7c33f9cc35a3395822179e63a84037570c9b67a040d10cf8ce7f6887e"
+    },
+    {
+      "recorded_at": "2026-11-29T08:28:48+00:00",
+      "slot": "morning",
+      "title": "Why repeated claims can start to feel true",
+      "topic": "illusory-truth-effect",
+      "source": "Hasher L, Goldstein D, Toppino T. Frequency and the conference of referential validity. Journal of Verbal Learning and Verbal Behavior, 1977;16:107–112.",
+      "video_id": "An06F9JKNMk",
+      "publish_at": null,
+      "manual_schedule": false,
+      "visibility": "public",
+      "script_sha256": "ee78c461acbbeac241349d57b2c9ec0a53fd63d9b7382feb6337a95748cbdcec"
     }
   ]
 }
