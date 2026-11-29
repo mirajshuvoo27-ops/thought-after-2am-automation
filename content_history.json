@@ -366,6 +366,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "ee78c461acbbeac241349d57b2c9ec0a53fd63d9b7382feb6337a95748cbdcec"
+    },
+    {
+      "recorded_at": "2026-11-29T22:00:26+00:00",
+      "slot": "evening",
+      "title": "Why people sometimes fail to notice a switched choice",
+      "topic": "choice-blindness",
+      "source": "Johansson P, Hall L, Sikström S, Olsson A. Failure to detect mismatches between intention and outcome in a simple decision task. Science, 2005;310(5745):116–119. doi:10.1126/science.1111709.",
+      "video_id": "Wa0Ayw3oiDo",
+      "publish_at": null,
+      "manual_schedule": false,
+      "visibility": "public",
+      "script_sha256": "253bd67ba0fa8bb73626e48802bc2df2a9360a8f90415ab073c831425a2ef561"
     }
   ]
 }
