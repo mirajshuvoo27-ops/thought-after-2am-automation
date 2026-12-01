@@ -390,6 +390,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "e5c4d4de775ae1c14ca1f7a776c0df218e7b098dc0afe65d963df8eb56aeb41e"
+    },
+    {
+      "recorded_at": "2026-12-01T05:24:27+00:00",
+      "slot": "evening",
+      "title": "Why owning something can make it seem more valuable",
+      "topic": "endowment-effect",
+      "source": "Kahneman D, Knetsch JL, Thaler RH. Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy, 1990;98(6):1325–1348. doi:10.1086/261737.",
+      "video_id": "VwpVQqM1MRE",
+      "publish_at": null,
+      "manual_schedule": false,
+      "visibility": "public",
+      "script_sha256": "221a7e9b5bc5240098603cd813ad7e63ee478f5452a91a87b35b1945817d56d3"
     }
   ]
 }
