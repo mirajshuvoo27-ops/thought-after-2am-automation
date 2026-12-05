@@ -2,11 +2,11 @@ name: Thought After 2AM - Scheduled Shorts
 
 on:
   schedule:
-    # GitHub cron is UTC. Publish Shorts publicly at the intended Bangladesh slot times.
-    #   Morning: 01:00 UTC = 07:00 Bangladesh
-    #   Evening: 15:00 UTC = 21:00 Bangladesh
-    - cron: '0 1 * * *'
+    # Prepare content ahead of the fixed US Eastern release times.
+    # YouTube itself publishes at 12:00 PM and 6:00 PM New York time.
+    # These UTC triggers work in both EST and EDT; YouTube handles DST conversion.
     - cron: '0 12 * * *'
+    - cron: '0 18 * * *'
   workflow_dispatch:
     inputs:
       slot:
@@ -36,7 +36,7 @@ jobs:
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
-      VIDEO_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '0 1 * * *' && 'morning' || 'evening') }}
+      VIDEO_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '0 12 * * *' && 'morning' || 'evening') }}
       DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'true' || 'false' }}
       PYTHONUNBUFFERED: "1"
     steps:
