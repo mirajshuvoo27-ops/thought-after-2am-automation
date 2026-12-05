@@ -414,6 +414,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "1e4bc781b6be683e629995aa9a63b17451c65ca0eacd409d1393b8ef16dc18a3"
+    },
+    {
+      "recorded_at": "2026-12-05T20:19:55+00:00",
+      "slot": "morning",
+      "title": "Why a second thing can slip past your attention",
+      "topic": "attentional-blink",
+      "source": "Raymond JE, Shapiro KL, Arnell KM. Temporary suppression of visual processing in an RSVP task: An attentional blink? Journal of Experimental Psychology: Human Perception and Performance. 1992;18(3):849–860.",
+      "video_id": "4_4blHpQCdQ",
+      "publish_at": "2026-12-06T17:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "3b717c3c66f6e8dfe22c6ae638400b7e544e4b940ab0ab9a2481ac7decd3c5c0"
     }
   ]
 }
