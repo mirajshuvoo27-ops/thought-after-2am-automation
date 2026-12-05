@@ -372,6 +372,18 @@ def generate(slot, entries, use_bank=True):
     fact_scenes = _split_narration(fact)
     scenes = [{"text": hook}]
     scenes.extend({"text": sentence} for sentence in fact_scenes)
+
+    # Some vetted facts are too concise for the channel's 40-55 second target.
+    # Add cautious context only when needed; it introduces no new study details.
+    base_words = sum(len(scene["text"].split()) for scene in scenes) + len(
+        "That is what this research found. What do you think?".split()
+    )
+    if base_words < 85:
+        scenes.extend([
+            {"text": "That does not mean the same result happens for everyone."},
+            {"text": "The details of the situation matter, so treat this as one finding, not a rule for every person."},
+        ])
+
     scenes.append({"text": "That is what this research found. What do you think?"})
     if len(scenes) > MAX_SCENES:
         raise RuntimeError(f"Topic needs {len(scenes)} scenes, above the {MAX_SCENES}-scene limit; shorten the verified topic fact instead of cutting narration.")
