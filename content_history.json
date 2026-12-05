@@ -426,6 +426,18 @@
       "manual_schedule": false,
       "visibility": "scheduled",
       "script_sha256": "3b717c3c66f6e8dfe22c6ae638400b7e544e4b940ab0ab9a2481ac7decd3c5c0"
+    },
+    {
+      "recorded_at": "2026-12-05T23:46:48+00:00",
+      "slot": "evening",
+      "title": "Why people may hesitate to help when others are present",
+      "topic": "bystander-effect",
+      "source": "Darley JM, Latané B. Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology. 1968;8(4):377–383. doi:10.1037/h0025589.",
+      "video_id": "3GO98tx0ZEQ",
+      "publish_at": "2026-12-06T23:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "486c3b3132709ed7913312dbf8da6f8825edd82167e62ac7d496faf571db7b4f"
     }
   ]
 }
