@@ -315,16 +315,59 @@ def generate(slot, entries, use_bank=True):
 
     topic = _plain_text(bank_topic["topic"])
     fact = _plain_text(bank_topic["fact"])
-    # Topic-specific question hook, derived only from the vetted topic wording.
-    hook_source = topic.split(":")[0].strip().rstrip(" .!?")
-    starts_with_why = bool(re.match(r"^why\s+", hook_source, flags=re.I))
-    hook_source = re.sub(r"^why\s+", "", hook_source, flags=re.I).strip()
-    if hook_source:
-        hook = ("Ever wonder why " if starts_with_why else "Ever wonder about ") + hook_source.lower() + "?"
-    else:
-        hook = "A psychology question worth thinking about"
+    # Specific, viewer-facing hooks beat generic "Ever wonder..." openings.
+    # Hooks stay within the vetted topic and add no new factual claims.
+    HOOKS = {
+        "sleep-loss-amygdala": "Why do worries hit harder when you're exhausted?",
+        "spotlight-effect": "That awkward moment? People noticed less than you think.",
+        "voice-recording": "Why does your recorded voice sound so unfamiliar?",
+        "frequency-illusion": "Notice a new thing, then suddenly see it everywhere?",
+        "hypnic-jerks": "Ever jolt awake just as you're falling asleep?",
+        "brain-energy-budget": "Your brain is small, but incredibly energy-hungry.",
+        "false-memory-mall": "Could a story make you remember something that never happened?",
+        "unfinished-tasks-plan": "Why does an unfinished task keep popping into your head?",
+        "phantom-vibration": "Did your phone just buzz—or did you imagine it?",
+        "sleep-paralysis": "What happens when your mind wakes before your body?",
+        "invisible-gorilla": "Can you miss something obvious while focusing hard?",
+        "mind-wandering": "Your mind may be somewhere else more often than you think.",
+        "own-name-attention": "How does your name cut through a noisy room?",
+        "doorway-effect": "Walk into a room and forget why? Here's a clue.",
+        "strange-face-mirror-illusion": "Why can your reflection look strange in dim light?",
+        "semantic-satiation": "Stare at one word long enough—it can feel wrong.",
+        "stroop-effect": "Can you ignore a word and name its ink color?",
+        "change-blindness": "A big change can happen—and you might miss it.",
+        "tip-of-the-tongue": "Know a name, but can't quite say it?",
+        "spacing-effect": "Could shorter study sessions help you remember more?",
+        "testing-effect": "Rereading feels easy—but trying to recall may work better.",
+        "mere-exposure-effect": "Why can something feel better just because it's familiar?",
+        "misinformation-effect": "Can the wording of a question change what you remember?",
+        "peak-end-rule": "The ending may shape how you remember the whole experience.",
+        "serial-position-effect": "Why do first and last items stick in memory?",
+        "mcgurk-effect": "Your eyes can change what your ears seem to hear.",
+        "rubber-hand-illusion": "Could your brain mistake a fake hand for your own?",
+        "false-consensus-effect": "Ever assume everyone sees things the way you do?",
+        "anchoring-effect": "A random number can quietly influence your next guess.",
+        "open-label-placebo": "Can a placebo have an effect when you know?",
+        "illusory-truth-effect": "Hear a claim repeatedly—and it may start feeling true.",
+        "choice-blindness": "Could you miss that your choice was secretly switched?",
+        "hindsight-bias": "After it happens, why does the past feel obvious?",
+        "endowment-effect": "Why can owning something make it feel more valuable?",
+        "framing-effect": "Same choice, different wording—would you decide differently?",
+        "attentional-blink": "Spot one thing, then miss the next?",
+        "bystander-effect": "Why can a crowd make helping less likely?",
+        "sunk-cost-effect": "Why keep going just because you've already invested?",
+        "ikea-effect": "Why can something feel special because you made it?",
+        "cocktail-party-effect": "How does your name stand out in background noise?",
+        "foot-in-the-door": "Can saying yes once make a second yes easier?",
+        "door-in-the-face": "Why can a smaller request feel easier after a bigger one?"
+    }
+    hook = HOOKS.get(bank_topic["id"])
+    if not hook:
+        hook_source = topic.split(":")[0].strip().rstrip(" .!?")
+        hook_source = re.sub(r"^why\\s+", "", hook_source, flags=re.I).strip()
+        hook = ("Why does " + hook_source.lower() + " happen?") if hook_source else "Here's a psychology effect you may recognize."
     if len(hook.split()) > MAX_HOOK_WORDS:
-        hook = "What can psychology teach us?"
+        raise RuntimeError(f"Hook exceeds {MAX_HOOK_WORDS} words for topic {bank_topic['id']}.")
 
     fact_scenes = _split_narration(fact)
     scenes = [{"text": hook}]
