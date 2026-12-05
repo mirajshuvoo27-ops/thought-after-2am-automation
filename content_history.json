@@ -402,6 +402,18 @@
       "manual_schedule": false,
       "visibility": "public",
       "script_sha256": "221a7e9b5bc5240098603cd813ad7e63ee478f5452a91a87b35b1945817d56d3"
+    },
+    {
+      "recorded_at": "2026-12-05T08:54:18+00:00",
+      "slot": "morning",
+      "title": "How the same choice can feel different when its wording changes",
+      "topic": "framing-effect",
+      "source": "Tversky A, Kahneman D. The Framing of Decisions and the Psychology of Choice. Science. 1981;211(4481):453–458. doi:10.1126/science.7455683.",
+      "video_id": "t3R-doeX_oU",
+      "publish_at": null,
+      "manual_schedule": false,
+      "visibility": "public",
+      "script_sha256": "1e4bc781b6be683e629995aa9a63b17451c65ca0eacd409d1393b8ef16dc18a3"
     }
   ]
 }
