@@ -378,11 +378,14 @@ def generate(slot, entries, use_bank=True):
     base_words = sum(len(scene["text"].split()) for scene in scenes) + len(
         "That is what this research found. What do you think?".split()
     )
-    if base_words < 85:
-        scenes.extend([
-            {"text": "That does not mean the same result happens for everyone."},
-            {"text": "The details of the situation matter, so treat this as one finding, not a rule for every person."},
-        ])
+    context_scenes = [
+        {"text": "That does not mean the same result happens for everyone."},
+        {"text": "The details of the situation matter."},
+        {"text": "It is one useful finding, not a rule for every person or every situation."},
+    ]
+    context_words = sum(len(scene["text"].split()) for scene in context_scenes)
+    if base_words < 90 and base_words + context_words <= MAX_WORDS:
+        scenes.extend(context_scenes)
 
     scenes.append({"text": "That is what this research found. What do you think?"})
     if len(scenes) > MAX_SCENES:
