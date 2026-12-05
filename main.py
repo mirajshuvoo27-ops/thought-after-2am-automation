@@ -457,7 +457,19 @@ def main(argv=None):
     event = os.environ.get("GITHUB_EVENT_NAME", "workflow_dispatch")
     log(f"SLOT={slot} EVENT={event} DRY_RUN={args.dry_run} SCRIPT={script_path}")
     log(f"TITLE: {data['title']}")
- 
+
+    publish_at = None
+    if not args.dry_run:
+        from youtube_upload import next_publish_at
+        publish_at = next_publish_at(slot)
+        # A delayed GitHub run may target tomorrow's slot. Do not schedule that
+        # same slot twice if an earlier delayed run already recorded it.
+        for entry in history.load()["videos"]:
+            if entry.get("slot") == slot and entry.get("publish_at") == publish_at:
+                log(f"SKIP: {slot} slot already scheduled for {publish_at} (video {entry.get('video_id', 'unknown')})")
+                write_step_summary([f"### Skipped duplicate {slot} slot", f"Already scheduled for {publish_at}."])
+                return
+
     final = OUTPUT / f"thought_after_2am_{slot}.mp4"
     seconds = render_video(data["scenes"], slot, final)
  
@@ -467,8 +479,7 @@ def main(argv=None):
         return
  
     stage("Upload privately and schedule public release (US Eastern)")
-    from youtube_upload import next_publish_at, upload_scheduled
-    publish_at = next_publish_at(slot)
+    from youtube_upload import upload_scheduled
     eastern_slot = "12:00 PM" if slot == "morning" else "6:00 PM"
     log(f"US Eastern publishing slot: {eastern_slot} | UTC: {publish_at}")
     video_id = upload_scheduled(final, data, publish_at)
