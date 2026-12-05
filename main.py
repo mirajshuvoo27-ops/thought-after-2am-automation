@@ -466,10 +466,13 @@ def main(argv=None):
         write_step_summary([f"### Dry run: {slot}", f"**{data['title']}** rendered ({seconds:.0f}s). Nothing was uploaded."])
         return
  
-    stage("Publish to YouTube (PUBLIC)")
-    from youtube_upload import upload_public
-    video_id = upload_public(final, data)
-    log(f"Published public video id: {video_id}  https://youtu.be/{video_id}")
+    stage("Upload privately and schedule public release (US Eastern)")
+    from youtube_upload import next_publish_at, upload_scheduled
+    publish_at = next_publish_at(slot)
+    eastern_slot = "12:00 PM" if slot == "morning" else "6:00 PM"
+    log(f"US Eastern publishing slot: {eastern_slot} | UTC: {publish_at}")
+    video_id = upload_scheduled(final, data, publish_at)
+    log(f"Uploaded private video id: {video_id}  https://youtu.be/{video_id}")
     end_stage()
 
     try:
@@ -480,9 +483,9 @@ def main(argv=None):
             "topic": data.get("topic", history.slugify(data["title"])),
             "source": data.get("source", ""),
             "video_id": video_id,
-            "publish_at": None,
-            "manual_schedule": False,
-            "visibility": "public",
+            "publish_at": publish_at,
+            "manual_schedule": True,
+            "visibility": "scheduled",
             "script_sha256": history.script_hash(data),
         })
         log("history updated")
@@ -491,10 +494,11 @@ def main(argv=None):
         print(f"::warning title=History not updated::{e}", flush=True)
  
     write_step_summary([
-        f"### Public {slot} Short",
+        f"### Scheduled {slot} Short",
         f"- **{data['title']}**",
-        f"- Video: https://youtu.be/{video_id} (published as Public)",
-        "- The video is public on YouTube; no manual scheduling is needed.",
+        f"- Video: https://youtu.be/{video_id} (uploaded privately)",
+        f"- Scheduled public release (US Eastern): {publish_at}",
+        "- Confirm it appears in YouTube Studio > Content > Scheduled.",
     ])
     log("DONE")
  
