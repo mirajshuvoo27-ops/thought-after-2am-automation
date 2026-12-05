@@ -238,6 +238,62 @@
       "fact": "In experiments, people who were given a coffee mug often asked for more money to sell it than other people were willing to pay to buy it. Researchers call this the endowment effect. The effect describes a tendency, not a rule for every purchase.",
       "source": "Kahneman D, Knetsch JL, Thaler RH. Experimental tests of the endowment effect and the Coase theorem. Journal of Political Economy, 1990;98(6):1325–1348. doi:10.1086/261737.",
       "caution": "Keep the example tied to experimental markets and say 'often' or 'tended to'. Do not imply all owners value all possessions more."
+    },
+    {
+      "id": "framing-effect",
+      "topic": "How the same choice can feel different when its wording changes",
+      "fact": "In a 1981 study, people chose between programs described as saving lives or as deaths. The options had equivalent outcomes, but the wording changed which option many people preferred. Researchers call this the framing effect. How a choice is presented can influence decisions.",
+      "source": "Tversky A, Kahneman D. The Framing of Decisions and the Psychology of Choice. Science. 1981;211(4481):453–458. doi:10.1126/science.7455683.",
+      "caution": "Describe the specific hypothetical decision problems and avoid claiming wording controls every decision."
+    },
+    {
+      "id": "attentional-blink",
+      "topic": "Why a second thing can slip past your attention",
+      "fact": "In rapid visual experiments, people identify a first target in a stream of letters or images. When a second target appears shortly afterward, they are often less likely to notice it. Researchers call this temporary attention gap the attentional blink. It shows that attention has limits over very short periods.",
+      "source": "Raymond JE, Shapiro KL, Arnell KM. Temporary suppression of visual processing in an RSVP task: An attentional blink? Journal of Experimental Psychology: Human Perception and Performance. 1992;18(3):849–860.",
+      "caution": "Use 'often' and describe rapid laboratory tasks; do not claim people are blind to everything during this period."
+    },
+    {
+      "id": "bystander-effect",
+      "topic": "Why people may hesitate to help when others are present",
+      "fact": "In a 1968 laboratory experiment, participants believed other people could also hear an emergency over an intercom. People who thought others were present were slower to report it. The researchers linked this result to diffusion of responsibility. The effect depends on the situation and does not mean nobody helps.",
+      "source": "Darley JM, Latané B. Bystander intervention in emergencies: Diffusion of responsibility. Journal of Personality and Social Psychology. 1968;8(4):377–383. doi:10.1037/h0025589.",
+      "caution": "Use the laboratory intercom experiment, not the oversimplified story about real-world witnesses. Emphasize that people do help in many group situations."
+    },
+    {
+      "id": "sunk-cost-effect",
+      "topic": "Why people keep going after investing time or money",
+      "fact": "In a 1985 study, researchers found that people who had paid more for a theater season ticket attended more plays afterward. The pattern is called the sunk-cost effect. Earlier spending can influence whether someone continues, even when that spending cannot be recovered. It is a tendency, not a rule.",
+      "source": "Arkes HR, Blumer C. The psychology of sunk cost. Organizational Behavior and Human Decision Processes. 1985;35(1):124–140. doi:10.1016/0749-5978(85)90049-4.",
+      "caution": "Do not advise financial decisions. Explain the psychological tendency with the theater ticket example."
+    },
+    {
+      "id": "ikea-effect",
+      "topic": "Why making something yourself can make it feel more valuable",
+      "fact": "In four studies, participants assembled boxes, folded origami, or built Lego sets. They sometimes valued their completed creations more highly because they had made them. Researchers called this the IKEA effect. The effect weakened when people failed to finish or their work was taken apart.",
+      "source": "Norton MI, Mochon D, Ariely D. The IKEA effect: When labor leads to love. Journal of Consumer Psychology. 2012;22(3):453–460. doi:10.1016/j.jcps.2011.08.002.",
+      "caution": "Mention that the effect appeared when participants successfully completed the task; do not generalize to every handmade object."
+    },
+    {
+      "id": "cocktail-party-effect",
+      "topic": "How you can notice your name in a noisy room",
+      "fact": "In a 1953 listening experiment, participants heard different speech messages in each ear and repeated one message aloud. Some could still notice meaningful information in the unattended message, such as their own name. This helped inspire research on selective attention in noisy environments.",
+      "source": "Cherry EC. Some experiments on the recognition of speech, with one and with two ears. Journal of the Acoustical Society of America. 1953;25(5):975–979. doi:10.1121/1.1907229.",
+      "caution": "Do not claim everyone always hears their name in noise; describe it as a finding from selective-listening research."
+    },
+    {
+      "id": "foot-in-the-door",
+      "topic": "Why agreeing to a small request can affect a later choice",
+      "fact": "In a 1966 study, researchers first asked some homeowners to make a small commitment. Later, they were more likely to agree to a much larger request than people who had not made the first commitment. The researchers called this the foot-in-the-door technique. Results depend on the request and context.",
+      "source": "Freedman JL, Fraser SC. Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology. 1966;4(2):195–202. doi:10.1037/h0023552.",
+      "caution": "Keep the claim tied to the study and avoid turning it into persuasion instructions or advice for manipulating people."
+    },
+    {
+      "id": "door-in-the-face",
+      "topic": "Why a smaller request can seem easier after a bigger one",
+      "fact": "In a 1975 study, researchers found that people were more likely to agree to a smaller request after first refusing a much larger one. The researchers called this the door-in-the-face technique. They discussed reciprocal concessions as one possible explanation. The effect is not guaranteed.",
+      "source": "Cialdini RB, Vincent JE, Lewis SK, Catalan J, Wheeler D, Darby BL. Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique. Journal of Personality and Social Psychology. 1975;31(2):206–215. doi:10.1037/h0076284.",
+      "caution": "Describe it neutrally as a research finding; do not provide instructions for using it to pressure people."
     }
   ]
 }
