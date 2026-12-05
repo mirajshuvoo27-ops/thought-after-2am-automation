@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Thought After 2AM - render one Short and publish it publicly on YouTube.
+"""Thought After 2AM - render one Short and schedule its public release on YouTube.
  
-Run by the GitHub workflow after generate_script.py has written video_<slot>.json.
+Run by GitHub Actions after generate_script.py writes video_<slot>.json. Videos are uploaded privately and scheduled for noon or 6 PM US Eastern.
     VIDEO_SLOT = morning | evening      (or --slot)
     DRY_RUN    = true  -> render only; no upload, no history entry   (or --dry-run)
  
