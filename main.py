@@ -495,7 +495,7 @@ def main(argv=None):
             "source": data.get("source", ""),
             "video_id": video_id,
             "publish_at": publish_at,
-            "manual_schedule": True,
+            "manual_schedule": False,
             "visibility": "scheduled",
             "script_sha256": history.script_hash(data),
         })
