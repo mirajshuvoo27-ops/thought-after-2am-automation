@@ -438,6 +438,18 @@
       "manual_schedule": false,
       "visibility": "scheduled",
       "script_sha256": "486c3b3132709ed7913312dbf8da6f8825edd82167e62ac7d496faf571db7b4f"
+    },
+    {
+      "recorded_at": "2026-12-06T20:19:41+00:00",
+      "slot": "morning",
+      "title": "Why people keep going after investing time or money",
+      "topic": "sunk-cost-effect",
+      "source": "Arkes HR, Blumer C. The psychology of sunk cost. Organizational Behavior and Human Decision Processes. 1985;35(1):124–140. doi:10.1016/0749-5978(85)90049-4.",
+      "video_id": "4oHiJhbboOY",
+      "publish_at": "2026-12-07T17:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "6bec95a9d96ab921d1a540bb121aac80dd68696dd310b1f4cd315b7983965489"
     }
   ]
 }
