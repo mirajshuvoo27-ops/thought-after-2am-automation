@@ -450,6 +450,18 @@
       "manual_schedule": false,
       "visibility": "scheduled",
       "script_sha256": "6bec95a9d96ab921d1a540bb121aac80dd68696dd310b1f4cd315b7983965489"
+    },
+    {
+      "recorded_at": "2026-12-06T23:52:10+00:00",
+      "slot": "evening",
+      "title": "Why making something yourself can make it feel more valuable",
+      "topic": "ikea-effect",
+      "source": "Norton MI, Mochon D, Ariely D. The IKEA effect: When labor leads to love. Journal of Consumer Psychology. 2012;22(3):453–460. doi:10.1016/j.jcps.2011.08.002.",
+      "video_id": "go43eBKevnU",
+      "publish_at": "2026-12-07T23:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "48604eae8cefb1d6e7df5c2ce288c89ccf384db91aa8fd303b5bcf2dfa5861fe"
     }
   ]
 }
