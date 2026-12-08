@@ -474,6 +474,18 @@
       "manual_schedule": false,
       "visibility": "scheduled",
       "script_sha256": "1cb6cc4c8335fbe1d30b4d3dbaa133bef52405b6249c97df1608ce4b00d6123c"
+    },
+    {
+      "recorded_at": "2026-12-08T05:57:48+00:00",
+      "slot": "evening",
+      "title": "Why agreeing to a small request can affect a later choice",
+      "topic": "foot-in-the-door",
+      "source": "Freedman JL, Fraser SC. Compliance without pressure: The foot-in-the-door technique. Journal of Personality and Social Psychology. 1966;4(2):195–202. doi:10.1037/h0023552.",
+      "video_id": "nP59alYtsLw",
+      "publish_at": "2026-12-08T23:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "b59b18b932bdb69b2aad29e8dbd590b307b9f450e71be0525701262641a33dd8"
     }
   ]
 }
