@@ -462,6 +462,18 @@
       "manual_schedule": false,
       "visibility": "scheduled",
       "script_sha256": "48604eae8cefb1d6e7df5c2ce288c89ccf384db91aa8fd303b5bcf2dfa5861fe"
+    },
+    {
+      "recorded_at": "2026-12-08T01:47:51+00:00",
+      "slot": "morning",
+      "title": "How you can notice your name in a noisy room",
+      "topic": "cocktail-party-effect",
+      "source": "Cherry EC. Some experiments on the recognition of speech, with one and with two ears. Journal of the Acoustical Society of America. 1953;25(5):975–979. doi:10.1121/1.1907229.",
+      "video_id": "y6Q95DLMgc4",
+      "publish_at": "2026-12-08T17:00:00Z",
+      "manual_schedule": false,
+      "visibility": "scheduled",
+      "script_sha256": "1cb6cc4c8335fbe1d30b4d3dbaa133bef52405b6249c97df1608ce4b00d6123c"
     }
   ]
 }
