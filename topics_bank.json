@@ -2,6 +2,13 @@
   "_about": "Vetted topics used first (in order). Each 'fact' is the ONLY factual claim the script may build on. Cite-check each source once before enabling automation. After the bank is used up, the generator asks Claude to choose new topics under the same accuracy rules.",
   "topics": [
     {
+      "id": "blood-vessel-length-fact-check",
+      "topic": "The viral claim that your blood vessels stretch 100,000 kilometres",
+      "fact": "A popular claim says all blood vessels in an adult add up to about 100,000 km, enough to circle Earth about 2.5 times. However, this figure is not a settled modern measurement: its historical trail leads to an old estimate based on assumptions about capillary density in a 50 kg adult male. Modern references give substantially different estimates, including roughly 9,000–19,000 km for capillaries in one recent review and about 40,000 km in a physiology textbook. The exact total varies with the method and assumptions; the safe takeaway is that the body contains an enormous branching network of arteries, veins and especially tiny capillaries.",
+      "source": "Kurzgesagt, 'We Fell For The Oldest Lie On The Internet' and its source notes (https://sites.google.com/view/sources-100k-blood-vessels/); Characteristics and importance of the microcirculation, Diagnostic and Interventional Imaging (2013); Levick, Introduction to Cardiovascular Physiology, section 1.6.",
+      "caution": "Do NOT state 100,000 km as an established fact or say the vessels definitely circle Earth 2.5 times. Explain that it is a widely repeated old estimate whose accuracy is disputed. Keep the newer estimates attributed to their sources and make clear that estimates differ by method and assumptions. Do not imply the capillary-only estimates are the total for all vessel types."
+    },
+    {
       "id": "sleep-loss-amygdala",
       "topic": "Why worries feel bigger when you're sleep-deprived (the '3 AM thoughts' effect)",
       "fact": "In a 2007 brain-imaging study, after a night without sleep, participants' amygdala responded more strongly to negative images, and its connection to the medial prefrontal cortex was weaker.",
