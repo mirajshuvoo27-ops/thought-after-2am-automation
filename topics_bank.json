@@ -294,6 +294,41 @@
       "fact": "In a 1975 study, researchers found that people were more likely to agree to a smaller request after first refusing a much larger one. The researchers called this the door-in-the-face technique. They discussed reciprocal concessions as one possible explanation. The effect is not guaranteed.",
       "source": "Cialdini RB, Vincent JE, Lewis SK, Catalan J, Wheeler D, Darby BL. Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique. Journal of Personality and Social Psychology. 1975;31(2):206–215. doi:10.1037/h0076284.",
       "caution": "Describe it neutrally as a research finding; do not provide instructions for using it to pressure people."
+    },
+    {
+      "id": "planning-fallacy",
+      "topic": "Why we underestimate how long our own plans will take",
+      "fact": "Across several experiments, people predicted when they would finish their own projects. Their estimates were often too optimistic, even when they considered their past experiences. Researchers called this pattern the planning fallacy.",
+      "source": "Buehler R, Griffin D, Ross M. Exploring the planning fallacy: Why people underestimate their task completion times. Journal of Personality and Social Psychology. 1994;67(3):366–381.",
+      "caution": "Describe it as a tendency found in studies, not a rule for every person or task. Do not give personal productivity or financial advice."
+    },
+    {
+      "id": "generation-effect",
+      "topic": "Why creating an answer can help it stick in memory",
+      "fact": "In memory experiments, people often remembered words they generated themselves better than words they simply read. Researchers called this memory advantage the generation effect.",
+      "source": "Slamecka NJ, Graf P. The generation effect: Delineation of a phenomenon. Journal of Experimental Psychology: Human Learning and Memory. 1978;4(6):592–604.",
+      "caution": "Keep the claim tied to memory experiments. Do not promise that generating answers always works better than reading."
+    },
+    {
+      "id": "self-reference-effect",
+      "topic": "Why information connected to yourself can be easier to remember",
+      "fact": "In memory experiments, participants often recalled words better when they judged whether each word described themselves than when they processed the words in other ways. Researchers called this the self-reference effect.",
+      "source": "Rogers TB, Kuiper NA, Kirker WS. Self-reference and the encoding of personal information. Journal of Personality and Social Psychology. 1977;35(9):677–688.",
+      "caution": "Describe the laboratory memory finding; do not claim that every personal detail is remembered better in everyday life."
+    },
+    {
+      "id": "dunning-kruger-effect",
+      "topic": "Why judging your own skill can sometimes be difficult",
+      "fact": "In a 1999 series of studies, participants who scored lower on some tests tended to overestimate their performance, while higher scorers sometimes underestimated theirs. The authors linked this pattern to differences in judging one's own skill.",
+      "source": "Kruger J, Dunning D. Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology. 1999;77(6):1121–1134.",
+      "caution": "Avoid labeling people as incompetent or claiming the effect applies to everyone. Explain it as a finding from specific tasks, and avoid oversimplified internet versions."
+    },
+    {
+      "id": "cognitive-dissonance",
+      "topic": "Why our actions and beliefs can sometimes feel uncomfortable together",
+      "fact": "In a 1959 experiment, participants who received a small payment to describe a dull task positively later rated it more favorably than participants paid more. Researchers interpreted the result through the idea of cognitive dissonance.",
+      "source": "Festinger L, Carlsmith JM. Cognitive consequences of forced compliance. Journal of Abnormal and Social Psychology. 1959;58(2):203–210.",
+      "caution": "Tie the claim to the specific experiment and its interpretation. Do not imply that every mismatch between actions and beliefs changes someone's attitude."
     }
   ]
 }
