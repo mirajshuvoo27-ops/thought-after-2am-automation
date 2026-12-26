@@ -27,7 +27,7 @@ MIN_WORDS, MAX_WORDS = 15, 112          # ~30-40 s at the channel's narration pa
 MIN_SCENES, MAX_SCENES = 3, 10
 MAX_HOOK_WORDS = 14
 MAX_SCENE_WORDS = 30
-BANNED = re.compile(r"\b(cures?|cured|guarantee[ds]?|prov(?:e[sd]?|en|ing)|miracle|shocking|doctors hate)\b|100\s?%", re.I)
+BANNED = re.compile(r"\b(cures?|cured|(?<!not )guarantee[ds]?|prov(?:e[sd]?|en|ing)|miracle|shocking|doctors hate)\b|100\s?%", re.I)
 
 SLOT_STYLE = {
     "morning": "Morning slot: curious, upbeat, a surprising fact to start someone's day.",
@@ -41,7 +41,7 @@ ACCURACY RULES (most important):
 - State only facts that are well established in peer-reviewed research or standard reference works. If something is debated or unknown, say so plainly ("scientists aren't sure").
 - Never invent studies, statistics, quotes, names, or dates. If you are not certain of a number, leave the number out and describe the finding in general terms.
 - Use careful wording for small or correlational studies ("in one study", "researchers found", "can", "tends to").
-- Do not use the words: prove, proved, proves, proven, guaranteed, cure, miracle, shocking.
+- Avoid absolute promises or certainty claims. Do not use prove, proved, proves, proven, cure, miracle, or shocking. Cautious wording such as "not guaranteed" is allowed when it accurately describes uncertainty.
 - No medical, diagnostic, or treatment advice. No supplements or drugs.
 - No myths (10% of the brain, left-brain/right-brain types, learning styles, etc.).
 - Only name a study or researcher in the narration if you are certain it is correct.
