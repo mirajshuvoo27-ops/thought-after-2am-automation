@@ -2,10 +2,17 @@ import json
 import unittest
 from pathlib import Path
 
-from generate_script import _short_title, _split_narration
+from generate_script import BANNED, _short_title, _split_narration
 
 
 class NarrationSplitterTests(unittest.TestCase):
+    def test_cautious_not_guaranteed_phrase_is_allowed(self):
+        self.assertIsNone(BANNED.search("The effect is not guaranteed."))
+
+    def test_absolute_guarantee_claim_is_still_blocked(self):
+        self.assertIsNotNone(BANNED.search("This result is guaranteed to work."))
+
+
     def assert_words_preserved(self, original, chunks):
         expected = original.lower().split()
         actual = " ".join(chunks).lower().split()
