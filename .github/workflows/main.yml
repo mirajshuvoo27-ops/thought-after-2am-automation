@@ -1,12 +1,6 @@
 name: Thought After 2AM - Scheduled Shorts
 
 on:
-  schedule:
-    # Prepare content ahead of the fixed US Eastern release times.
-    # YouTube itself publishes at 12:00 PM and 6:00 PM New York time.
-    # These UTC triggers work in both EST and EDT; YouTube handles DST conversion.
-    - cron: '0 12 * * *'
-    - cron: '0 18 * * *'
   workflow_dispatch:
     inputs:
       slot:
